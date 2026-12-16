@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tiếng Lòng Hậu Phương | Báo Điện Tử Tổ 2 – Lớp 10A8</title>
-<meta name="description" content="Chuyên trang báo điện tử Tiếng Lòng Hậu Phương của Tổ 2 - Lớp 10A8: phân tích Héc-to từ biệt Ăng-đrô-mác, thư tay giả định, phỏng vấn phụ nữ trong chiến tranh cổ đại, video, podcast, mô hình STEAM và mã QR.">
+<meta name="description" content="Chuyên trang báo điện tử Tiếng Lòng Hậu Phương của Tổ 2 - Lớp 10A8: phân tích Héc-to từ biệt Ăng-đrô-mác, thư tay giả định, phỏng vấn phụ nữ trong chiến tranh cổ đại, video, podcast, mô hình STEAM.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -145,7 +145,7 @@ p+p{margin-top:.85rem}
 .btn.primary:hover{opacity:.92;color:#fff}
 
 .pod-card{border:1px solid var(--line);background:var(--paper-2);padding:1rem}
-.pod-list{display:grid;gap:.45rem;margin:.75rem 0}
+.pod-list{display:grid;gap:.45rem;margin:.75rem 0;max-height:26rem;overflow-y:auto;position:relative}
 .pod-item{background:var(--paper);border:1px solid var(--line);padding:.6rem .75rem;cursor:pointer;font-size:.86rem}
 .pod-item.active{border-left:3px solid var(--red);background:var(--red-soft)}
 .pod-item strong{display:block;font-size:.73rem;color:var(--red);margin-bottom:.15rem}
@@ -187,7 +187,7 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
 .v-chip.active{border-color:var(--red);background:var(--red-soft);color:var(--red)}
 .voice-out{margin-top:.6rem;padding:.65rem .8rem;background:var(--paper-2);border-left:3px solid var(--red);font-size:.86rem;font-style:italic}
 
-/* Interactive Quiz, Discussion, Survey & QR */
+/* Interactive Quiz, Discussion, Survey */
 .interact-two{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;align-items:start}
 .box-card{border:1px solid var(--line);background:var(--paper-2);padding:1.15rem}
 .q-opt{width:100%;text-align:left;display:flex;gap:.55rem;padding:.62rem .8rem;margin-top:.5rem;border:1px solid var(--line);background:var(--paper);color:var(--text);font-size:.88rem;cursor:pointer;border-radius:3px}
@@ -201,11 +201,6 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
 .bar-track{height:7px;background:var(--paper);border:1px solid var(--line);margin-top:.2rem}
 .bar-fill{height:100%;background:var(--red)}
 
-.qr-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.65rem;margin-top:.85rem}
-.qr-card{border:1px solid var(--line);background:var(--paper);padding:.6rem;text-align:center}
-.qr-card canvas{width:110px;height:110px;margin:0 auto .4rem;background:#fff;padding:4px;border:1px solid var(--line);image-rendering:pixelated}
-.qr-card small{display:block;color:var(--muted);font-size:.72rem;margin-bottom:.35rem}
-
 /* Newspaper Colophon Footer */
 .news-footer{background:var(--paper);border-top:3px double var(--line-strong);margin-top:2rem;padding:1.8rem 0;font-size:.84rem;color:var(--muted)}
 .foot-flex{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;align-items:center}
@@ -214,7 +209,7 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
   .front-grid,.article-layout,.media-two,.letter-grid,.steam-grid,.interact-two{grid-template-columns:1fr}
   .lead-story,.article-col{padding-right:0;border-right:0;border-bottom:1px solid var(--line);padding-bottom:1.2rem}
   .art-strip{grid-template-columns:1fr 1fr}
-  .voice-row,.qr-grid{grid-template-columns:1fr}
+  .voice-row{grid-template-columns:1fr}
 }
 </style>
 </head>
@@ -253,14 +248,14 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
       <a href="#thu-tay">Thư hậu phương</a>
       <a href="#goc-nhin">Phỏng vấn &amp; Góc nhìn</a>
       <a href="#steam">Mô hình STEAM</a>
-      <a href="#tuong-tac">Bạn đọc &amp; Mã QR</a>
+      <a href="#tuong-tac">Bạn đọc &amp; Tương tác</a>
     </nav>
     <div class="hot-bar">
       <span class="hot-badge">Tiêu điểm</span>
       <a href="#phan-tich">Nỗi đau Ăng-đrô-mác bên cổng thành Xê</a> ·
       <a href="#da-phuong-tien">Nghe Podcast diễn cảm đối thoại chia tay</a> ·
       <a href="#steam">Khám phá sa bàn chuyển động Tổ 2</a> ·
-      <a href="#khao-sat">Gửi khảo sát cảm xúc qua mã QR</a>
+      <a href="#khao-sat">Gửi khảo sát cảm xúc</a>
     </div>
   </div>
 </div>
@@ -405,24 +400,37 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
       <aside class="pod-card" id="podcast">
         <h3 style="font-size:1.05rem;margin-bottom:.5rem">🎙️ Podcast: Diễn cảm đoạn đối thoại chia tay</h3>
         <audio id="podAudio" controls style="width:100%" preload="metadata">
-          <source src="assets/nhac-nen-hau-phuong.wav" type="audio/wav">
+          <source src="assets/podcast-doi-thoai.mp3" type="audio/mpeg">
         </audio>
+        <audio id="bgAudio" src="assets/nhac-nen-hau-phuong.wav" preload="metadata" loop></audio>
         <div class="pod-list" id="podList">
           <div class="pod-item active" data-t="0">
             <strong>Ăng-đrô-mác (00:00)</strong>
-            “Chàng ơi, lòng dũng cảm của chàng sẽ giết chết chàng mất! Chàng chẳng thương con thơ còn dại, chẳng thương thiếp sắp thành kẻ góa bụa hay sao?”
+            “Chàng định đi đâu? Thiếp xin chàng, đừng dại dột xông ra trận tiền! Nhìn kìa, cổng thành Xê đang mở rộng cửa tử. Nếu chàng chết,
           </div>
-          <div class="pod-item" data-t="11">
-            <strong>Héc-to (00:11)</strong>
-            “Nàng hỡi, lòng ta cũng đau xé trước mọi điều nàng lo sợ. Nhưng ta sẽ hổ thẹn với dân thành Tơ-roa nếu lẩn tránh chiến trận như kẻ hèn nhát.”
+          <div class="pod-item" data-t="14">
+            <strong>Ăng-đrô-mác (00:14)</strong>
+            con của chúng ta sẽ thành mồ côi, còn thiếp biết nương tựa vào ai? Xin chàng hãy nghĩ lại! Hãy ở lại nơi hậu phương này, vì tình phu thê, vì đứa con thơ dại.”
           </div>
-          <div class="pod-item" data-t="23">
-            <strong>Người dẫn chuyện (00:23)</strong>
-            Héc-to đưa tay đón con nhưng bé A-xti-a-nắc khóc thét vì chiếc mũ trụ đồng. Người cha vội tháo mũ đặt xuống đất và âu yếm ôm con vào lòng.
+          <div class="pod-item" data-t="32">
+            <strong>Héc-to (00:32)</strong>
+            “Nàng đừng khóc. Lời của nàng, ta nghe mà đau thắt ruột gan. Nhưng ta là người anh hùng thành Tơ-roa, làm sao trốn tránh được bổn phận?
           </div>
-          <div class="pod-item" data-t="35">
-            <strong>Héc-to (00:35)</strong>
-            “Nàng đừng quá sầu muộn trong lòng. Hãy giữ ngọn lửa mái ấm, còn chiến trận đã có ta và những người đàn ông thành Tơ-roa gánh vác.”
+          <div class="pod-item" data-t="39">
+            <strong>Héc-to (00:39)</strong>
+            Danh dự của dòng họ, sự an nguy của dân tộc đang đặt trên vai ta. Nếu ta hèn nhát, sau này còn mặt mũi nào nhìn tổ tiên, nhìn bà con? Ta không sợ chết, ta chỉ sợ bị người đời khinh.
+          </div>
+          <div class="pod-item" data-t="50">
+            <strong>Héc-to (00:50)</strong>
+            Ta không thể ở lại. Nhưng ta xin thề: dù có hy sinh, ta cũng sẽ chiến đấu đến hơi thở cuối cùng để bảo vệ thành Xê và gia đình chúng ta.”
+          </div>
+          <div class="pod-item" data-t="62">
+            <strong>Ăng-đrô-mác (01:02)</strong>
+            “A-xti-a-nắc con ơi! Cha con sắp bỏ hai mẹ con mình đi rồi…”
+          </div>
+          <div class="pod-item" data-t="73">
+            <strong>Héc-to (01:13)</strong>
+            “Hãy đứng lên đi, Ăng-đrô-mác. Hãy lau nước mắt đi, tương lai vẫn còn trước mắt chúng ta. Hãy để con biết cha nó là một vị anh hùng. Dù ta không còn thì…”
           </div>
         </div>
         <div style="display:flex;gap:.5rem;flex-wrap:wrap">
@@ -579,10 +587,10 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
     </div>
   </section>
 
-  <!-- GÓC BẠN ĐỌC: TRẮC NGHIỆM (4 CÂU), KHẢO SÁT CẢM XÚC & MÃ QR -->
+  <!-- GÓC BẠN ĐỌC: TRẮC NGHIỆM (4 CÂU), KHẢO SÁT CẢM XÚC -->
   <section class="news-block fade-item" id="tuong-tac">
     <div class="sec-head">
-      <h2>Bạn đọc &amp; Tương tác · Trắc nghiệm, Khảo sát &amp; Mã QR</h2>
+      <h2>Bạn đọc &amp; Tương tác · Trắc nghiệm &amp; Khảo sát</h2>
       <span>4 câu hỏi tương tác</span>
     </div>
 
@@ -601,7 +609,7 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
       </div>
     </div>
 
-    <div class="interact-two" id="khao-sat">
+    <div id="khao-sat">
       <div class="box-card">
         <div style="font-size:.74rem;font-weight:700;text-transform:uppercase;color:var(--red);margin-bottom:.35rem">Thăm dò bạn đọc</div>
         <h3 style="font-size:1.08rem;margin-bottom:.65rem">Bảng khảo sát cảm xúc sau khi đọc báo</h3>
@@ -617,35 +625,6 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
         <div id="svStats" style="margin-top:.85rem"></div>
       </div>
 
-      <div class="box-card" id="ma-qr">
-        <div style="font-size:.74rem;font-weight:700;text-transform:uppercase;color:var(--red);margin-bottom:.35rem">Tiện ích số hóa</div>
-        <h3 style="font-size:1.08rem;margin-bottom:.4rem">Mã QR truy cập nhanh chuyên trang</h3>
-        <p style="font-size:.82rem;color:var(--muted);margin-bottom:.6rem">Dán đường dẫn khi đăng trang báo lên mạng để tạo mã QR in lên mô hình STEAM:</p>
-        <div style="display:flex;gap:.45rem">
-          <input class="field" id="qrUrl" type="url" value="https://tienglonghauphuong-to2.vercel.app/">
-          <button class="btn" id="qrUpdateBtn" type="button">Tạo QR</button>
-        </div>
-        <div class="qr-grid">
-          <div class="qr-card">
-            <canvas id="qrPod" width="110" height="110"></canvas>
-            <strong>QR Podcast</strong>
-            <small>Đối thoại chia tay</small>
-            <button class="btn" data-dl="qrPod" data-fn="qr-podcast.png" type="button" style="padding:.3rem .55rem;font-size:.72rem">Tải PNG</button>
-          </div>
-          <div class="qr-card">
-            <canvas id="qrVid" width="110" height="110"></canvas>
-            <strong>QR Video</strong>
-            <small>Video minh họa</small>
-            <button class="btn" data-dl="qrVid" data-fn="qr-video.png" type="button" style="padding:.3rem .55rem;font-size:.72rem">Tải PNG</button>
-          </div>
-          <div class="qr-card">
-            <canvas id="qrSurv" width="110" height="110"></canvas>
-            <strong>QR Khảo sát</strong>
-            <small>Cảm xúc bạn đọc</small>
-            <button class="btn" data-dl="qrSurv" data-fn="qr-khaosat.png" type="button" style="padding:.3rem .55rem;font-size:.72rem">Tải PNG</button>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 </main>
@@ -699,7 +678,7 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
     { t:27, img:'assets/doan-tu-cong-xe.jpg', tag:'Cảnh 04 / 05 · Khoảng lặng nhân bản', text:'Người cha cởi bỏ mũ trụ, âu yếm ôm con vào lòng và lau nước mắt cho vợ.' },
     { t:37, img:'assets/thu-tay-hau-phuong.jpg', tag:'Cảnh 05 / 05 · Thông điệp Tổ 2', text:'Hãy biết trân trọng hòa bình và gìn giữ ngọn lửa yêu thương trong mỗi mái ấm.' }
   ];
-  const podAudio = document.getElementById('podAudio');
+  const podAudio = document.getElementById('podAudio'), bgAudio = document.getElementById('bgAudio');
   const storyImg = document.getElementById('storyImg'), storyTag = document.getElementById('storyTag'), storyText = document.getElementById('storyText');
   const vPlayBtn = document.getElementById('vPlayBtn'), vResetBtn = document.getElementById('vResetBtn'), vRange = document.getElementById('vRange'), vClock = document.getElementById('vClock');
   let vidPlaying = false, vidT = 0, lastSc = -1, vTimer = null;
@@ -716,12 +695,12 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
   vPlayBtn.addEventListener('click', () => {
     vidPlaying = !vidPlaying; vPlayBtn.textContent = vidPlaying ? '⏸ Tạm dừng' : '▶ Phát video';
     if (vidPlaying) {
-      podAudio.currentTime = Math.min(podAudio.duration || 46, vidT); podAudio.play().catch(()=>{});
-      vTimer = setInterval(() => { vidT += 0.5; if (vidT >= 46) { vidT = 0; vidPlaying = false; clearInterval(vTimer); vPlayBtn.textContent = '▶ Phát video'; podAudio.pause(); } showSc(vidT); }, 500);
-    } else { clearInterval(vTimer); podAudio.pause(); }
+      bgAudio.currentTime = Math.min(bgAudio.duration || 46, vidT); bgAudio.play().catch(()=>{});
+      vTimer = setInterval(() => { vidT += 0.5; if (vidT >= 46) { vidT = 0; vidPlaying = false; clearInterval(vTimer); vPlayBtn.textContent = '▶ Phát video'; bgAudio.pause(); } showSc(vidT); }, 500);
+    } else { clearInterval(vTimer); bgAudio.pause(); }
   });
-  vResetBtn.addEventListener('click', () => { vidT = 0; showSc(0); podAudio.currentTime = 0; });
-  vRange.addEventListener('input', () => { vidT = Number(vRange.value); showSc(vidT); podAudio.currentTime = Math.min(podAudio.duration || 46, vidT); });
+  vResetBtn.addEventListener('click', () => { vidT = 0; showSc(0); bgAudio.currentTime = 0; });
+  vRange.addEventListener('input', () => { vidT = Number(vRange.value); showSc(vidT); bgAudio.currentTime = Math.min(bgAudio.duration || 46, vidT); });
 
   const sumBtn = document.getElementById('sumBtn'), sumBox = document.getElementById('sumBox');
   sumBtn.addEventListener('click', () => {
@@ -734,12 +713,15 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
   const podItems = document.querySelectorAll('.pod-item'), podSyncBtn = document.getElementById('podSyncBtn');
   podAudio.addEventListener('timeupdate', () => {
     let act = 0; podItems.forEach((it,i)=>{ if(podAudio.currentTime>=Number(it.dataset.t)) act=i; });
-    podItems.forEach((it,i)=>it.classList.toggle('active', i===act));
+    podItems.forEach((it,i)=>{ if(i===act && !it.classList.contains('active')) it.parentNode.scrollTop = it.offsetTop - 8; it.classList.toggle('active', i===act); });
   });
   podItems.forEach(it => it.addEventListener('click', () => { podAudio.currentTime = Number(it.dataset.t); podAudio.play().catch(()=>{}); }));
+  podAudio.addEventListener('play', () => { bgAudio.pause(); podSyncBtn.textContent = '⏸ Tạm dừng'; });
+  podAudio.addEventListener('pause', () => { podSyncBtn.textContent = '▶ Nghe nhạc nền & thoại'; });
+  bgAudio.addEventListener('play', () => podAudio.pause());
   podSyncBtn.addEventListener('click', () => {
-    if (podAudio.paused) { podAudio.play().catch(()=>{}); podSyncBtn.textContent = '⏸ Tạm dừng'; }
-    else { podAudio.pause(); podSyncBtn.textContent = '▶ Nghe nhạc nền & thoại'; }
+    if (podAudio.paused) { podAudio.play().catch(()=>{}); }
+    else { podAudio.pause(); }
   });
   document.getElementById('podUpload').addEventListener('change', e => {
     if (e.target.files[0]) { podAudio.src = URL.createObjectURL(e.target.files[0]); podAudio.play().catch(()=>{}); }
@@ -749,8 +731,8 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
   const readLetterBtn = document.getElementById('readLetterBtn'), letterPs = document.querySelectorAll('#letterSheet p');
   let lTimer = null, lIdx = 0;
   readLetterBtn.addEventListener('click', () => {
-    if (lTimer) { clearInterval(lTimer); lTimer=null; letterPs.forEach(p=>p.classList.remove('reading')); podAudio.pause(); readLetterBtn.textContent='🕯️ Đọc thư cùng nhạc nền'; return; }
-    podAudio.currentTime = 0; podAudio.play().catch(()=>{});
+    if (lTimer) { clearInterval(lTimer); lTimer=null; letterPs.forEach(p=>p.classList.remove('reading')); bgAudio.pause(); readLetterBtn.textContent='🕯️ Đọc thư cùng nhạc nền'; return; }
+    bgAudio.currentTime = 0; bgAudio.play().catch(()=>{});
     lIdx = 0; letterPs[0].classList.add('reading'); readLetterBtn.textContent = '⏸ Dừng đọc';
     lTimer = setInterval(() => {
       lIdx++; if (lIdx >= letterPs.length) { clearInterval(lTimer); lTimer=null; letterPs.forEach(p=>p.classList.remove('reading')); readLetterBtn.textContent='🕯️ Đọc thư cùng nhạc nền'; return; }
@@ -861,71 +843,6 @@ table.news-table{width:100%;border-collapse:collapse;font-size:.88rem}
     setTimeout(() => { document.getElementById('svOk').textContent = ''; }, 2400);
   });
 
-  // 11. QR Generator
-  const QRGen = (function(){
-    const EXP=new Uint8Array(512),LOG=new Uint8Array(256);let x=1;
-    for(let i=0;i<255;i++){EXP[i]=x;LOG[x]=i;x=(x<<1)^(x&128?0x11d:0);}
-    for(let i=255;i<512;i++)EXP[i]=EXP[i-255];
-    const mul=(a,b)=>(a===0||b===0)?0:EXP[LOG[a]+LOG[b]];
-    function rs(data,ec){
-      let p=[1];
-      for(let i=0;i<ec;i++){const n=new Array(p.length+1).fill(0);for(let j=0;j<p.length;j++){n[j]^=p[j];n[j+1]^=mul(p[j],EXP[i]);}p=n;}
-      const r=new Array(data.length+ec).fill(0);for(let i=0;i<data.length;i++)r[i]=data[i];
-      for(let i=0;i<data.length;i++){const c=r[i];if(c!==0)for(let j=0;j<p.length;j++)r[i+j]^=mul(p[j],c);}
-      return r.slice(data.length);
-    }
-    const SP=[null,{s:21,d:19,e:7,b:1,k:19,a:[]},{s:25,d:34,e:10,b:1,k:34,a:[6,18]},{s:29,d:55,e:15,b:1,k:55,a:[6,22]},{s:33,d:80,e:20,b:1,k:80,a:[6,26]},{s:37,d:108,e:26,b:1,k:108,a:[6,30]},{s:41,d:136,e:18,b:2,k:68,a:[6,34]},{s:45,d:156,e:20,b:2,k:78,a:[6,22,38]},{s:49,d:194,e:24,b:2,k:97,a:[6,24,42]}];
-    function make(txt){
-      const bytes=Array.from(new TextEncoder().encode(txt));let v=1;
-      while(v<SP.length&&bytes.length+2>SP[v].d)v++;if(v>=SP.length){v=SP.length-1;bytes.length=SP[v].d-2;}
-      const sp=SP[v],bits=[],pb=(val,l)=>{for(let i=l-1;i>=0;i--)bits.push((val>>i)&1);};
-      pb(4,4);pb(bytes.length,8);bytes.forEach(b=>pb(b,8));pb(0,Math.min(4,sp.d*8-bits.length));
-      while(bits.length%8!==0)bits.push(0);
-      const cw=[];for(let i=0;i<bits.length;i+=8){let val=0;for(let j=0;j<8;j++)val=(val<<1)|bits[i+j];cw.push(val);}
-      const pad=[0xec,0x11];let pi=0;while(cw.length<sp.d){cw.push(pad[pi%2]);pi++;}
-      const db=[],eb=[];let off=0;for(let b=0;b<sp.b;b++){const blk=cw.slice(off,off+sp.k);off+=sp.k;db.push(blk);eb.push(rs(blk,sp.e));}
-      const fb=[];for(let i=0;i<sp.k;i++)db.forEach(b=>fb.push(b[i]));for(let i=0;i<sp.e;i++)eb.forEach(b=>fb.push(b[i]));
-      const N=sp.s,mat=Array.from({length:N},()=>new Int8Array(N).fill(-1)),fn=Array.from({length:N},()=>new Uint8Array(N));
-      const sf=(r,c,val)=>{if(r>=0&&c>=0&&r<N&&c<N){mat[r][c]=val?1:0;fn[r][c]=1;}};
-      const df=(r,c)=>{for(let dr=-1;dr<=7;dr++)for(let dc=-1;dc<=7;dc++){const rr=r+dr,cc=c+dc;if(rr>=0&&cc>=0&&rr<N&&cc<N)sf(rr,cc,(dr>=0&&dr<=6&&dc>=0&&dc<=6)&&(dr===0||dr===6||dc===0||dc===6||(dr>=2&&dr<=4&&dc>=2&&dc<=4)));}};
-      df(0,0);df(0,N-7);df(N-7,0);
-      for(let i=8;i<N-8;i++){sf(6,i,i%2===0);sf(i,6,i%2===0);}sf(N-8,8,1);
-      for(const ar of sp.a)for(const ac of sp.a){if((ar===6&&ac===6)||(ar===6&&ac===N-7)||(ar===N-7&&ac===6))continue;for(let dr=-2;dr<=2;dr++)for(let dc=-2;dc<=2;dc++)sf(ar+dr,ac+dc,Math.max(Math.abs(dr),Math.abs(dc))!==1);}
-      for(let i=0;i<9;i++)if(i!==6){fn[8][i]=1;fn[i][8]=1;}
-      for(let i=0;i<8;i++){fn[8][N-1-i]=1;fn[N-1-i][8]=1;}
-      if(v>=7){let rem=v;for(let i=0;i<12;i++)rem=(rem<<1)^((rem>>>11)*0x1f25);const vb=(v<<12)|rem;for(let i=0;i<18;i++){const bit=(vb>>i)&1,a=Math.floor(i/3),b=i%3;sf(N-11+b,a,bit);sf(a,N-11+b,bit);}}
-      const ab=[];fb.forEach(b=>{for(let i=7;i>=0;i--)ab.push((b>>i)&1);});
-      let bi=0,up=true;
-      for(let right=N-1;right>=1;right-=2){if(right===6)right=5;for(let vt=0;vt<N;vt++){const r=up?N-1-vt:vt;for(let j=0;j<2;j++){const c=right-j;if(!fn[r][c]){const bit=bi<ab.length?ab[bi++]:0;mat[r][c]=bit^(((r+c)%2===0)?1:0);}}}up=!up;}
-      const fmt=0x77c4;
-      for(let i=0;i<6;i++)sf(8,i,(fmt>>(14-i))&1);
-      sf(8,7,(fmt>>8)&1);sf(8,8,(fmt>>7)&1);sf(7,8,(fmt>>6)&1);
-      for(let i=0;i<6;i++)sf(5-i,8,(fmt>>(5-i))&1);
-      for(let i=0;i<7;i++)sf(N-1-i,8,(fmt>>(14-i))&1);
-      for(let i=0;i<8;i++)sf(8,N-1-i,(fmt>>i)&1);
-      return mat;
-    }
-    return {
-      draw(cv,txt){
-        const m=make(txt),N=m.length,ctx=cv.getContext('2d'),sz=cv.width,pad=2,cell=sz/(N+pad*2);
-        ctx.fillStyle='#fff';ctx.fillRect(0,0,sz,sz);ctx.fillStyle='#14171c';
-        for(let r=0;r<N;r++)for(let c=0;c<N;c++)if(m[r][c]===1)ctx.fillRect(Math.floor((c+pad)*cell),Math.floor((r+pad)*cell),Math.ceil(cell),Math.ceil(cell));
-      }
-    };
-  })();
-  const qrUrl = document.getElementById('qrUrl');
-  if (window.location.protocol.startsWith('http')) qrUrl.value = window.location.origin + window.location.pathname;
-  function drawAllQR(){
-    const base = (qrUrl.value.trim() || 'https://tienglonghauphuong-to2.vercel.app/').split('#')[0];
-    QRGen.draw(document.getElementById('qrPod'), base + '#podcast');
-    QRGen.draw(document.getElementById('qrVid'), base + '#video');
-    QRGen.draw(document.getElementById('qrSurv'), base + '#khao-sat');
-  }
-  drawAllQR();
-  document.getElementById('qrUpdateBtn').addEventListener('click', drawAllQR);
-  document.querySelectorAll('[data-dl]').forEach(b => b.addEventListener('click', () => {
-    const a = document.createElement('a'); a.href = document.getElementById(b.dataset.dl).toDataURL('image/png'); a.download = b.dataset.fn; a.click();
-  }));
 })();
 </script>
 </body>
